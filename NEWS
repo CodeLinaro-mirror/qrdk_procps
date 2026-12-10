@@ -1,5 +1,7 @@
 procps-ng-NEXT
 ---------------
+  * library
+    internal: Add CLOCK_BOOTIME and OPATH defaults
 
 procps-ng-4.0.8
 ---------------
