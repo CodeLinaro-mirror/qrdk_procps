@@ -1,6 +1,7 @@
-procps-ng-NEXT
+procps-ng-4.0.8
 ---------------
   * library
+    version: inc revision to 3 now 1:3:0
     internal: Various fixes for Hurd                       merge !303
     internal: tolerate incomplete podman pid isolation     issue #442
     internal: reduce exposure to EACCES for 'environ'      issue #443
