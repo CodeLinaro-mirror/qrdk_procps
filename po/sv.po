@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: procps-ng 4.0.7rc1\n"
 "Report-Msgid-Bugs-To: procps@freelists.org\n"
-"POT-Creation-Date: 2026-08-04 20:47+1000\n"
+"POT-Creation-Date: 2026-12-10 18:59+1100\n"
 "PO-Revision-Date: 2026-08-05 21:40+0200\n"
 "Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -23,7 +23,7 @@ msgstr ""
 msgid "write error"
 msgstr "skrivfel"
 
-#: src/free.c:73 src/hugetop.c:404 src/slabtop.c:108 src/uptime.c:106
+#: src/free.c:73 src/hugetop.c:427 src/slabtop.c:108 src/uptime.c:106
 #, c-format
 msgid " %s [options]\n"
 msgstr " %s [flaggor]\n"
@@ -203,37 +203,37 @@ msgstr "Totalt:"
 msgid "Comm:"
 msgstr "Til.:"
 
-#: src/hugetop.c:363
+#: src/hugetop.c:386
 msgid "     PID     SHARED    PRIVATE COMMAND"
 msgstr "     PID      DELAT     PRIVAT KOMMANDo"
 
-#: src/hugetop.c:406 src/slabtop.c:110
+#: src/hugetop.c:429 src/slabtop.c:110
 msgid " -d, --delay <secs>  delay updates\n"
 msgstr " -d, --delay <sek>   fördröjning mellan uppdateringar\n"
 
-#: src/hugetop.c:407
+#: src/hugetop.c:430
 msgid " -n, --numa          display per NUMA nodes Huge pages information\n"
 msgstr ""
 " -n, --numa          visa information om stora sidor (hugepages) per NUMA "
 "node\n"
 
-#: src/hugetop.c:408 src/slabtop.c:111
+#: src/hugetop.c:431 src/slabtop.c:111
 msgid " -o, --once          only display once, then exit\n"
 msgstr " -o, --once          visa endast en gång, avsluta sedan\n"
 
-#: src/hugetop.c:409
+#: src/hugetop.c:432
 msgid " -H, --human         display human-readable output\n"
 msgstr " -H, --human         visa mänskligt läsbar utdata\n"
 
-#: src/hugetop.c:445 src/slabtop.c:201
+#: src/hugetop.c:468 src/slabtop.c:201
 msgid "illegal delay"
 msgstr "felaktig fördröjning"
 
-#: src/hugetop.c:448 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
+#: src/hugetop.c:471 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
 msgid "delay must be positive integer"
 msgstr "fördröjningen måste vara ett positivt heltal"
 
-#: src/hugetop.c:476 src/slabtop.c:331
+#: src/hugetop.c:499 src/slabtop.c:331
 msgid "terminal setting retrieval"
 msgstr "hämta terminalinställningar"
 
@@ -285,11 +285,11 @@ msgstr "felaktigt argument %c"
 
 #: src/kill.c:137 src/kill.c:154 src/pmap.c:805 src/pmap.c:820 src/skill.c:381
 #: src/skill.c:465 src/tload.c:135 src/tload.c:140 src/vmstat.c:1083
-#: src/vmstat.c:1092 src/watch.c:1205 src/watch.c:1226
+#: src/vmstat.c:1092 src/watch.c:1211 src/watch.c:1232
 msgid "failed to parse argument"
 msgstr "misslyckades att tolka argumentet"
 
-#: src/kill.c:142 src/pgrep.c:946 src/pidof.c:250 src/pidof.c:290
+#: src/kill.c:142 src/pgrep.c:975 src/pidof.c:250 src/pidof.c:290
 #: src/sysctl.c:894
 msgid "internal error"
 msgstr "internt fel"
@@ -474,7 +474,7 @@ msgstr ""
 msgid "  --env <name=val,...>     match on environment variable\n"
 msgstr "  --env <namn=värde,…>     matcha mot miljövariabler\n"
 
-#: src/pgrep.c:238 src/pgrep.c:842 src/w.c:424
+#: src/pgrep.c:238 src/pgrep.c:871 src/w.c:424
 msgid "Unable to create pid info structure"
 msgstr "Kan inte skapa pid-informationspost"
 
@@ -482,58 +482,58 @@ msgstr "Kan inte skapa pid-informationspost"
 msgid "invalid empty list"
 msgstr "felaktig tom lista"
 
-#: src/pgrep.c:385
+#: src/pgrep.c:389
 msgid "Unable to open pidfile"
 msgstr "Kan inte öppna pid-filen"
 
-#: src/pgrep.c:392
+#: src/pgrep.c:396
 msgid "Locking check for pidfile failed"
 msgstr "Låskontrollen för pid-filen misslyckades"
 
-#: src/pgrep.c:422
+#: src/pgrep.c:437
 #, c-format
 msgid "invalid user name: %s"
 msgstr "felaktigt användarnamn: %s"
 
-#: src/pgrep.c:439
+#: src/pgrep.c:454
 #, c-format
 msgid "invalid group name: %s"
 msgstr "felaktigt gruppnamn: %s"
 
-#: src/pgrep.c:450
+#: src/pgrep.c:465
 #, c-format
 msgid "invalid process group: %s"
 msgstr "felaktig processgrupp: %s"
 
-#: src/pgrep.c:462
+#: src/pgrep.c:477
 #, c-format
 msgid "invalid session id: %s"
 msgstr "felaktigt sessions-id: %s"
 
-#: src/pgrep.c:474
+#: src/pgrep.c:489
 #, c-format
 msgid "not a number: %s"
 msgstr "inte ett tal: %s"
 
-#: src/pgrep.c:524
+#: src/pgrep.c:539
 #, c-format
 msgid "not a hex string: %s"
 msgstr "inte en hexadecimal sträng: %s"
 
-#: src/pgrep.c:559 src/skill.c:162
+#: src/pgrep.c:574 src/skill.c:162
 msgid "Unable to read process namespace information"
 msgstr "Kan inte läsa processnamnrymdsinformation"
 
-#: src/pgrep.c:754
+#: src/pgrep.c:769
 #, c-format
 msgid "regex error: %s"
 msgstr "reguttr-fel: %s"
 
-#: src/pgrep.c:837
+#: src/pgrep.c:852
 msgid "Error reading reference namespace information\n"
 msgstr "Fel när referensnamnrymdens information lästes\n"
 
-#: src/pgrep.c:963
+#: src/pgrep.c:992
 #, c-format
 msgid ""
 "pattern that searches for process name longer than 15 characters will result "
@@ -544,12 +544,12 @@ msgstr ""
 "noll träffar\n"
 "Prova flaggan ”%s -f” för att matcha mot den fullständiga kommandoraden."
 
-#: src/pgrep.c:1129
+#: src/pgrep.c:1158
 #, c-format
 msgid "Unknown signal \"%s\"."
 msgstr "Okänd signal ”%s”."
 
-#: src/pgrep.c:1316
+#: src/pgrep.c:1345
 #, c-format
 msgid ""
 "-L without -F makes no sense\n"
@@ -558,7 +558,7 @@ msgstr ""
 "-L utan -F är meningslöst.\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1323
+#: src/pgrep.c:1352
 #, c-format
 msgid ""
 "Cannot use pidfile and pid option together\n"
@@ -567,7 +567,7 @@ msgstr ""
 "Kan inte använda pid-filen och pid-flaggan tillsammans\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1328
+#: src/pgrep.c:1357
 #, c-format
 msgid ""
 "pidfile not valid\n"
@@ -576,7 +576,7 @@ msgstr ""
 "pid-filen är inte giltig.\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1336
+#: src/pgrep.c:1365
 #, c-format
 msgid ""
 "Cannot use --quiet and -a,--list-full options together\n"
@@ -585,7 +585,7 @@ msgstr ""
 "Det går inte att använda flaggorna --quiet och -a,--list-full tillsammans\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1341
+#: src/pgrep.c:1370
 #, c-format
 msgid ""
 "Cannot use --quiet and -l,--list-name options together\n"
@@ -594,7 +594,7 @@ msgstr ""
 "Det går inte att använda flaggorna --quiet och -l,--list-name tillsammans\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1350
+#: src/pgrep.c:1379
 #, c-format
 msgid ""
 "only one pattern can be provided\n"
@@ -603,7 +603,7 @@ msgstr ""
 "endast ett mönster kan anges\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1354
+#: src/pgrep.c:1383
 #, c-format
 msgid ""
 "no matching criteria specified\n"
@@ -612,41 +612,41 @@ msgstr ""
 "inget matchande kriterium angivet\n"
 "Prova ”%s --help” för mer information."
 
-#: src/pgrep.c:1424
+#: src/pgrep.c:1453
 #, c-format
 msgid "pidfd_open for process %ld failed"
 msgstr "pidfd_open för process %ld misslyckades"
 
-#: src/pgrep.c:1427
+#: src/pgrep.c:1456
 #, c-format
 msgid "%s killed (pid %lu)\n"
 msgstr "%s dödad (pid %lu)\n"
 
-#: src/pgrep.c:1432
+#: src/pgrep.c:1461
 #, c-format
 msgid "pid %ld killed, but process_mrelease failed"
 msgstr "pid %ld dödad, men process_mrelease misslyckades"
 
-#: src/pgrep.c:1442
+#: src/pgrep.c:1471
 #, c-format
 msgid "killing pid %ld failed"
 msgstr "att döda pid %ld misslyckades"
 
-#: src/pgrep.c:1456
+#: src/pgrep.c:1485
 #, c-format
 msgid "waiting for %s (pid %lu)\n"
 msgstr "väntar på %s (pid %lu)\n"
 
-#: src/pgrep.c:1460
+#: src/pgrep.c:1489
 msgid "pidfd_open() not implemented in Linux < 5.3"
 msgstr "pidfd_open() är inte implementerat i Linux < 5.3"
 
-#: src/pgrep.c:1463
+#: src/pgrep.c:1492
 #, c-format
 msgid "opening pid %ld failed"
 msgstr "att öppna pid %ld misslyckades"
 
-#: src/pgrep.c:1477
+#: src/pgrep.c:1506
 msgid "epoll_wait failed"
 msgstr "epoll_wait misslyckades"
 
@@ -4301,18 +4301,18 @@ msgstr ""
 
 #. Translation Hint: next 2 must be treated together, with WORDS above & below aligned
 #: src/top/top_nls.c:812
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used,~3 %9.9s~2buff/cache~3 "
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2avail,~3 %9.9s~2buff/cache~3 "
 "~1    "
 msgstr ""
 "%s %s:~3 %9.9s~2totalt,~3 %9.9s~2fritt,~3 %9.9s~2anv.,~3 %9.9s~2buff/cache~3 "
 "~1    "
 
 #: src/top/top_nls.c:814
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used.~3 %9.9s~2avail %s~3"
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2free.~3  %9.9s~2free %s~3"
 msgstr ""
 "%s %s:~3 %9.9s~2totalt,~3 %9.9s~2fritt,~3 %9.9s~2anv.,~3 %9.9s~2tillg %s~3"
 
@@ -4815,25 +4815,25 @@ msgstr "%13lu grenar\n"
 msgid "-S requires k, K, m or M (default is KiB)"
 msgstr "-S kräver k, K, m eller M (standard är KiB)"
 
-#: src/watch.c:121
+#: src/watch.c:122
 #, c-format
 msgid " %s [options] command\n"
 msgstr " %s [flaggor] kommando\n"
 
-#: src/watch.c:124
+#: src/watch.c:125
 msgid "  -b, --beep             beep if command has a non-zero exit\n"
 msgstr "  -b, --beep             pip om kommandot avslutas med annat än noll\n"
 
-#: src/watch.c:125
+#: src/watch.c:126
 msgid "  -c, --color            interpret ANSI color and style sequences\n"
 msgstr "  -c, --color            tolka ANSI färg- och stilsekvenser\n"
 
-#: src/watch.c:126
+#: src/watch.c:127
 msgid ""
 "  -C, --no-color         do not interpret ANSI color and style sequences\n"
 msgstr "  -C, --no-color         tolka inte ANSI färg- och stilsekvenser\n"
 
-#: src/watch.c:127
+#: src/watch.c:128
 msgid ""
 "  -d, --differences[=<permanent>]\n"
 "                         highlight changes between updates\n"
@@ -4841,20 +4841,20 @@ msgstr ""
 "  -d, --differences[=<permanent>]\n"
 "                         markera ändringar mellan uppdateringar\n"
 
-#: src/watch.c:129
+#: src/watch.c:130
 msgid "  -e, --errexit          exit if command has a non-zero exit\n"
 msgstr ""
 "  -e, --errexit          avsluta om kommandot avslutas med annat än noll\n"
 
-#: src/watch.c:130
+#: src/watch.c:131
 msgid "  -f, --follow           Follow the output and don't clear screen\n"
 msgstr "  -f, --follow           Följ utdata och töm inte skärmen\n"
 
-#: src/watch.c:131
+#: src/watch.c:132
 msgid "  -g, --chgexit          exit when output from command changes\n"
 msgstr "  -g, --chgexit          avsluta när utdata från kommandot ändras\n"
 
-#: src/watch.c:132
+#: src/watch.c:133
 msgid ""
 "  -q, --equexit <cycles>\n"
 "                         exit when output from command does not change\n"
@@ -4862,68 +4862,68 @@ msgstr ""
 "  -q, --equexit <cykler>\n"
 "                         avsluta när utdata från kommandot inte ändras\n"
 
-#: src/watch.c:134
+#: src/watch.c:135
 msgid "  -n, --interval <secs>  seconds to wait between updates\n"
 msgstr "  -n, --interval <sek>   sekunder att vänta mellan uppdateringar\n"
 
-#: src/watch.c:135
+#: src/watch.c:136
 msgid "  -p, --precise          -n includes command running time\n"
 msgstr "  -p, --precise          -n inkluderar kommandots körtid\n"
 
-#: src/watch.c:136
+#: src/watch.c:137
 msgid "  -r, --no-rerun         do not rerun program on window resize\n"
 msgstr ""
 "  -r, --no-rerun         kör inte om programmet vid ändring av "
 "fönsterstorlek\n"
 
-#: src/watch.c:137
+#: src/watch.c:138
 msgid "  -s, --shotsdir         directory to store screenshots\n"
 msgstr " -s, --shotsdir          katalog att lagra skärmbilder i\n"
 
-#: src/watch.c:138
+#: src/watch.c:139
 msgid "  -t, --no-title         turn off header\n"
 msgstr "  -t, --no-title         slå av rubrik\n"
 
-#: src/watch.c:139
+#: src/watch.c:140
 msgid "  -w, --no-wrap          turn off line wrapping\n"
 msgstr "  -w, --no-wrap          slå av radbrytning\n"
 
-#: src/watch.c:140
+#: src/watch.c:141
 msgid "  -x, --exec             pass command to exec instead of \"sh -c\"\n"
 msgstr ""
 "  -x, --exec             skicka kommandot till exec istället för ”sh -c”\n"
 
-#: src/watch.c:143
+#: src/watch.c:144
 msgid " -v, --version  output version information and exit\n"
 msgstr " -v, --version  skriv ut versionsinformation och avsluta\n"
 
-#: src/watch.c:582
+#: src/watch.c:588
 #, c-format
 msgid "Every %.1fs: "
 msgstr "Var %.1f s: "
 
-#: src/watch.c:935
+#: src/watch.c:941
 msgid "unable to create IPC pipes"
 msgstr "kan inte skapa IPC-rör"
 
-#: src/watch.c:942
+#: src/watch.c:948
 msgid "unable to fork process"
 msgstr "kan inte grena av process"
 
-#: src/watch.c:988
+#: src/watch.c:994
 msgid "fdopen"
 msgstr "fdopen"
 
-#: src/watch.c:1177
+#: src/watch.c:1183
 msgid "Could not parse interval from WATCH_INTERVAL"
 msgstr "Kunde inte tolka intervall från WATCH_INTERVAL"
 
-#: src/watch.c:1247
+#: src/watch.c:1253
 #, c-format
 msgid "Follow -f option conflicts with change options -d,-e or -q"
 msgstr "Följflaggan -f står i konfligt med ändringsflaggorna -d, -e eller -q"
 
-#: src/watch.c:1343
+#: src/watch.c:1349
 msgid "command exit with a non-zero status, press a key to exit"
 msgstr ""
 "kommandot avslutade med en nollskild status, tryck en tangent för att avsluta"

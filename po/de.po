@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: procps-ng-4.0.6rc1\n"
 "Report-Msgid-Bugs-To: procps@freelists.org\n"
-"POT-Creation-Date: 2026-08-04 20:47+1000\n"
+"POT-Creation-Date: 2026-12-10 18:59+1100\n"
 "PO-Revision-Date: 2026-01-11 23:06+0100\n"
 "Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
@@ -22,7 +22,7 @@ msgstr ""
 msgid "write error"
 msgstr "Schreibfehler"
 
-#: src/free.c:73 src/hugetop.c:404 src/slabtop.c:108 src/uptime.c:106
+#: src/free.c:73 src/hugetop.c:427 src/slabtop.c:108 src/uptime.c:106
 #, c-format
 msgid " %s [options]\n"
 msgstr " %s [OPTIONEN]\n"
@@ -203,37 +203,37 @@ msgstr "Gesamt:"
 msgid "Comm:"
 msgstr "Comm:"
 
-#: src/hugetop.c:363
+#: src/hugetop.c:386
 msgid "     PID     SHARED    PRIVATE COMMAND"
 msgstr ""
 
-#: src/hugetop.c:406 src/slabtop.c:110
+#: src/hugetop.c:429 src/slabtop.c:110
 msgid " -d, --delay <secs>  delay updates\n"
 msgstr " -d, --delay <sec>   Aktualisierungsverzögerung\n"
 
-#: src/hugetop.c:407
+#: src/hugetop.c:430
 msgid " -n, --numa          display per NUMA nodes Huge pages information\n"
 msgstr ""
 " -n, --numa          pro NUMA-Knoten Huge-Pages-Informationen\n"
 "                       anzeigen\n"
 
-#: src/hugetop.c:408 src/slabtop.c:111
+#: src/hugetop.c:431 src/slabtop.c:111
 msgid " -o, --once          only display once, then exit\n"
 msgstr " -o, --once          nur einmal anzeigen, dann beenden\n"
 
-#: src/hugetop.c:409
+#: src/hugetop.c:432
 msgid " -H, --human         display human-readable output\n"
 msgstr " -h, --human         menschenlesbare Ausgabe\n"
 
-#: src/hugetop.c:445 src/slabtop.c:201
+#: src/hugetop.c:468 src/slabtop.c:201
 msgid "illegal delay"
 msgstr "ungültige Verzögerung"
 
-#: src/hugetop.c:448 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
+#: src/hugetop.c:471 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
 msgid "delay must be positive integer"
 msgstr "Verzögerung muss eine positive Ganzzahl sein"
 
-#: src/hugetop.c:476 src/slabtop.c:331
+#: src/hugetop.c:499 src/slabtop.c:331
 msgid "terminal setting retrieval"
 msgstr ""
 
@@ -289,11 +289,11 @@ msgstr "ungültiges Argument %c"
 
 #: src/kill.c:137 src/kill.c:154 src/pmap.c:805 src/pmap.c:820 src/skill.c:381
 #: src/skill.c:465 src/tload.c:135 src/tload.c:140 src/vmstat.c:1083
-#: src/vmstat.c:1092 src/watch.c:1205 src/watch.c:1226
+#: src/vmstat.c:1092 src/watch.c:1211 src/watch.c:1232
 msgid "failed to parse argument"
 msgstr "Argument konnte nicht eingelesen werden"
 
-#: src/kill.c:142 src/pgrep.c:946 src/pidof.c:250 src/pidof.c:290
+#: src/kill.c:142 src/pgrep.c:975 src/pidof.c:250 src/pidof.c:290
 #: src/sysctl.c:894
 msgid "internal error"
 msgstr "Interner Fehler"
@@ -486,7 +486,7 @@ msgstr ""
 msgid "  --env <name=val,...>     match on environment variable\n"
 msgstr "  --env <Name=Wert,...>    nach Umgebungsvariable suchen\n"
 
-#: src/pgrep.c:238 src/pgrep.c:842 src/w.c:424
+#: src/pgrep.c:238 src/pgrep.c:871 src/w.c:424
 msgid "Unable to create pid info structure"
 msgstr "PID-Informationsstruktur konnte nicht angelegt werden"
 
@@ -495,58 +495,58 @@ msgstr "PID-Informationsstruktur konnte nicht angelegt werden"
 msgid "invalid empty list"
 msgstr "Ungültige Namensraumliste"
 
-#: src/pgrep.c:385
+#: src/pgrep.c:389
 msgid "Unable to open pidfile"
 msgstr "PID-Datei konnte nicht geöffnet werden"
 
-#: src/pgrep.c:392
+#: src/pgrep.c:396
 msgid "Locking check for pidfile failed"
 msgstr "Überprüfung auf Sperre für PID-Datei ist fehlgeschlagen"
 
-#: src/pgrep.c:422
+#: src/pgrep.c:437
 #, c-format
 msgid "invalid user name: %s"
 msgstr "Ungültiger Benutzername: %s"
 
-#: src/pgrep.c:439
+#: src/pgrep.c:454
 #, c-format
 msgid "invalid group name: %s"
 msgstr "Ungültiger Gruppenname: %s"
 
-#: src/pgrep.c:450
+#: src/pgrep.c:465
 #, c-format
 msgid "invalid process group: %s"
 msgstr "Ungültige Prozessgruppe: %s"
 
-#: src/pgrep.c:462
+#: src/pgrep.c:477
 #, c-format
 msgid "invalid session id: %s"
 msgstr "Ungültige Sitzungs-ID: %s"
 
-#: src/pgrep.c:474
+#: src/pgrep.c:489
 #, c-format
 msgid "not a number: %s"
 msgstr "Keine Zahl: %s"
 
-#: src/pgrep.c:524
+#: src/pgrep.c:539
 #, c-format
 msgid "not a hex string: %s"
 msgstr "Keine hexadezimale Zeichenkette: %s"
 
-#: src/pgrep.c:559 src/skill.c:162
+#: src/pgrep.c:574 src/skill.c:162
 msgid "Unable to read process namespace information"
 msgstr "Fehler beim Lesen der Informationen für Prozess-Namensraum"
 
-#: src/pgrep.c:754
+#: src/pgrep.c:769
 #, c-format
 msgid "regex error: %s"
 msgstr "Fehler im regulären Ausdruck: %s"
 
-#: src/pgrep.c:837
+#: src/pgrep.c:852
 msgid "Error reading reference namespace information\n"
 msgstr "Fehler beim Lesen der Informationen für den Referenz-Namensraum\n"
 
-#: src/pgrep.c:963
+#: src/pgrep.c:992
 #, c-format
 msgid ""
 "pattern that searches for process name longer than 15 characters will result "
@@ -558,12 +558,12 @@ msgstr ""
 "Mit der Option »%s -f« können Sie versuchen, nach der gesamten Befehlszeile "
 "suchen zu lassen."
 
-#: src/pgrep.c:1129
+#: src/pgrep.c:1158
 #, c-format
 msgid "Unknown signal \"%s\"."
 msgstr "Unbekanntes Signal »%s«."
 
-#: src/pgrep.c:1316
+#: src/pgrep.c:1345
 #, c-format
 msgid ""
 "-L without -F makes no sense\n"
@@ -572,7 +572,7 @@ msgstr ""
 "-L ohne -F ergibt keinen Sinn.\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1323
+#: src/pgrep.c:1352
 #, c-format
 msgid ""
 "Cannot use pidfile and pid option together\n"
@@ -581,7 +581,7 @@ msgstr ""
 "pidfile- und pid-Optionen können nicht zusammen verwendet werden\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1328
+#: src/pgrep.c:1357
 #, c-format
 msgid ""
 "pidfile not valid\n"
@@ -590,7 +590,7 @@ msgstr ""
 "pidfile ist ungültig\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1336
+#: src/pgrep.c:1365
 #, c-format
 msgid ""
 "Cannot use --quiet and -a,--list-full options together\n"
@@ -600,7 +600,7 @@ msgstr ""
 "werden\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1341
+#: src/pgrep.c:1370
 #, c-format
 msgid ""
 "Cannot use --quiet and -l,--list-name options together\n"
@@ -610,7 +610,7 @@ msgstr ""
 "werden\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1350
+#: src/pgrep.c:1379
 #, c-format
 msgid ""
 "only one pattern can be provided\n"
@@ -619,7 +619,7 @@ msgstr ""
 "nur ein Muster kann angegeben werden\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1354
+#: src/pgrep.c:1383
 #, c-format
 msgid ""
 "no matching criteria specified\n"
@@ -628,41 +628,41 @@ msgstr ""
 "keine Übereinstimmungskriterien angegeben\n"
 "Rufen Sie »%s --help« auf für weitere Informationen."
 
-#: src/pgrep.c:1424
+#: src/pgrep.c:1453
 #, c-format
 msgid "pidfd_open for process %ld failed"
 msgstr "pidfd_open ist für Prozess %ld fehlgeschlagen"
 
-#: src/pgrep.c:1427
+#: src/pgrep.c:1456
 #, c-format
 msgid "%s killed (pid %lu)\n"
 msgstr "%s abgewürgt (PID %lu)\n"
 
-#: src/pgrep.c:1432
+#: src/pgrep.c:1461
 #, c-format
 msgid "pid %ld killed, but process_mrelease failed"
 msgstr "pid %ld wurde abgewürgt, aber process_mrelease ist fehlgeschlagen"
 
-#: src/pgrep.c:1442
+#: src/pgrep.c:1471
 #, c-format
 msgid "killing pid %ld failed"
 msgstr "Abwürgen von Prozess-ID %ld fehlgeschlagen"
 
-#: src/pgrep.c:1456
+#: src/pgrep.c:1485
 #, c-format
 msgid "waiting for %s (pid %lu)\n"
 msgstr "Warten auf %s (PID %lu)\n"
 
-#: src/pgrep.c:1460
+#: src/pgrep.c:1489
 msgid "pidfd_open() not implemented in Linux < 5.3"
 msgstr "pidfd_open() ist in Linux < 5.3 nicht implementiert"
 
-#: src/pgrep.c:1463
+#: src/pgrep.c:1492
 #, c-format
 msgid "opening pid %ld failed"
 msgstr "Öffnen von %ld ist fehlgeschlagen"
 
-#: src/pgrep.c:1477
+#: src/pgrep.c:1506
 msgid "epoll_wait failed"
 msgstr "epoll_wait ist fehlgeschlagen"
 
@@ -4220,18 +4220,18 @@ msgstr ""
 
 #. Translation Hint: next 2 must be treated together, with WORDS above & below aligned
 #: src/top/top_nls.c:812
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used,~3 %9.9s~2buff/cache~3 "
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2avail,~3 %9.9s~2buff/cache~3 "
 "~1    "
 msgstr ""
 "%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used,~3 %9.9s~2buff/cache~3 "
 "~1    "
 
 #: src/top/top_nls.c:814
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used.~3 %9.9s~2avail %s~3"
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2free.~3  %9.9s~2free %s~3"
 msgstr ""
 "%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used.~3 %9.9s~2avail %s~3"
 
@@ -4727,28 +4727,28 @@ msgstr "%13lu Forks\n"
 msgid "-S requires k, K, m or M (default is KiB)"
 msgstr "-S benötigt k, K, m oder M (Vorgabe ist KiB)"
 
-#: src/watch.c:121
+#: src/watch.c:122
 #, c-format
 msgid " %s [options] command\n"
 msgstr " %s [Optionen] Befehl\n"
 
-#: src/watch.c:124
+#: src/watch.c:125
 msgid "  -b, --beep             beep if command has a non-zero exit\n"
 msgstr ""
 "  -b, --beep             Warnklang abspielen, wenn die Ausgabe des\n"
 "                         Befehls nicht Null ist\n"
 
-#: src/watch.c:125
+#: src/watch.c:126
 msgid "  -c, --color            interpret ANSI color and style sequences\n"
 msgstr "  -c, --color            ANSI-Farb- und Stilsequenzen interpretieren\n"
 
-#: src/watch.c:126
+#: src/watch.c:127
 msgid ""
 "  -C, --no-color         do not interpret ANSI color and style sequences\n"
 msgstr ""
 "  -C, --no-color         ANSI-Farb- und Stilsequenzen nicht interpretieren\n"
 
-#: src/watch.c:127
+#: src/watch.c:128
 msgid ""
 "  -d, --differences[=<permanent>]\n"
 "                         highlight changes between updates\n"
@@ -4757,24 +4757,24 @@ msgstr ""
 "                         Änderungen zwischen Aktualisierungen\n"
 "                         hervorheben\n"
 
-#: src/watch.c:129
+#: src/watch.c:130
 msgid "  -e, --errexit          exit if command has a non-zero exit\n"
 msgstr ""
 "  -e, --errexit          abbrechen, wenn die Ausgabe des Befehls\n"
 "                         nicht Null ist\n"
 
-#: src/watch.c:130
+#: src/watch.c:131
 msgid "  -f, --follow           Follow the output and don't clear screen\n"
 msgstr ""
 "  -f, --follow           der Ausgabe folgen und Bildschirm nicht leeren\n"
 
-#: src/watch.c:131
+#: src/watch.c:132
 msgid "  -g, --chgexit          exit when output from command changes\n"
 msgstr ""
 "  -g, --chgexit          beenden, wenn sich die Ausgabe des Befehls\n"
 "                         ändert\n"
 
-#: src/watch.c:132
+#: src/watch.c:133
 msgid ""
 "  -q, --equexit <cycles>\n"
 "                         exit when output from command does not change\n"
@@ -4783,74 +4783,74 @@ msgstr ""
 "Ausgabe des Befehls\n"
 "                           nicht ändert\n"
 
-#: src/watch.c:134
+#: src/watch.c:135
 msgid "  -n, --interval <secs>  seconds to wait between updates\n"
 msgstr ""
 "  -n, --interval <Sek>   Wartezeit zwischen Aktualisierungen\n"
 "                         in Sekunden\n"
 
-#: src/watch.c:135
+#: src/watch.c:136
 msgid "  -p, --precise          -n includes command running time\n"
 msgstr "  -p, --precise          -n schließt Befehlslaufzeit ein\n"
 
-#: src/watch.c:136
+#: src/watch.c:137
 msgid "  -r, --no-rerun         do not rerun program on window resize\n"
 msgstr ""
 "  -r, --no-rerun         Programm bei Änderungen der Fenstergröße\n"
 "                           nicht neu ausführen\n"
 
-#: src/watch.c:137
+#: src/watch.c:138
 msgid "  -s, --shotsdir         directory to store screenshots\n"
 msgstr ""
 "  -s, --shotsdir         Verzeichnis zum Speichern von\n"
 "                         Bildschirmaufnahmen\n"
 
-#: src/watch.c:138
+#: src/watch.c:139
 msgid "  -t, --no-title         turn off header\n"
 msgstr "  -t, --no-title         Kopfzeile nicht anzeigen\n"
 
-#: src/watch.c:139
+#: src/watch.c:140
 msgid "  -w, --no-wrap          turn off line wrapping\n"
 msgstr "  -w, --no-wrap          Zeilenumbrüche deaktivieren\n"
 
-#: src/watch.c:140
+#: src/watch.c:141
 msgid "  -x, --exec             pass command to exec instead of \"sh -c\"\n"
 msgstr ""
 "  -x, --exec             auszuführenden Befehl übergeben anstelle\n"
 "                         von »sh -c«\n"
 
-#: src/watch.c:143
+#: src/watch.c:144
 msgid " -v, --version  output version information and exit\n"
 msgstr " -v, --version  Versionsinformation anzeigen und beenden\n"
 
-#: src/watch.c:582
+#: src/watch.c:588
 #, c-format
 msgid "Every %.1fs: "
 msgstr "Alle %.1fs: "
 
-#: src/watch.c:935
+#: src/watch.c:941
 msgid "unable to create IPC pipes"
 msgstr "IPC-Pipes konnten nicht angelegt werden"
 
-#: src/watch.c:942
+#: src/watch.c:948
 msgid "unable to fork process"
 msgstr "Prozess kann nicht geforkt werden"
 
-#: src/watch.c:988
+#: src/watch.c:994
 msgid "fdopen"
 msgstr "fdopen"
 
-#: src/watch.c:1177
+#: src/watch.c:1183
 msgid "Could not parse interval from WATCH_INTERVAL"
 msgstr "Intervall konnte nicht aus WATCH_INTERVAL ermittelt werden"
 
-#: src/watch.c:1247
+#: src/watch.c:1253
 #, c-format
 msgid "Follow -f option conflicts with change options -d,-e or -q"
 msgstr ""
 "Folgen der -f-Option kollidiert mit den Änderungsoptionen -d, -e oder -q"
 
-#: src/watch.c:1343
+#: src/watch.c:1349
 msgid "command exit with a non-zero status, press a key to exit"
 msgstr ""
 "der Befehl wurde mit einem von Null verschiedenen Exit-Status beendet, "

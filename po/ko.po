@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: procps-ng 4.0.7rc1\n"
 "Report-Msgid-Bugs-To: procps@freelists.org\n"
-"POT-Creation-Date: 2026-08-04 20:47+1000\n"
+"POT-Creation-Date: 2026-12-10 18:59+1100\n"
 "PO-Revision-Date: 2026-08-05 11:51+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
@@ -23,7 +23,7 @@ msgstr ""
 msgid "write error"
 msgstr "쓰기 오류"
 
-#: src/free.c:73 src/hugetop.c:404 src/slabtop.c:108 src/uptime.c:106
+#: src/free.c:73 src/hugetop.c:427 src/slabtop.c:108 src/uptime.c:106
 #, c-format
 msgid " %s [options]\n"
 msgstr " %s [<옵션>]\n"
@@ -199,35 +199,35 @@ msgstr "총  계:"
 msgid "Comm:"
 msgstr "커  밋:"
 
-#: src/hugetop.c:363
+#: src/hugetop.c:386
 msgid "     PID     SHARED    PRIVATE COMMAND"
 msgstr "     PID     공  유    자체 명령"
 
-#: src/hugetop.c:406 src/slabtop.c:110
+#: src/hugetop.c:429 src/slabtop.c:110
 msgid " -d, --delay <secs>  delay updates\n"
 msgstr " -d, --delay <초>    지연 시간 갱신\n"
 
-#: src/hugetop.c:407
+#: src/hugetop.c:430
 msgid " -n, --numa          display per NUMA nodes Huge pages information\n"
 msgstr " -n, --numa          NUMA 노드별 거대 페이지 정보를 출력합니다\n"
 
-#: src/hugetop.c:408 src/slabtop.c:111
+#: src/hugetop.c:431 src/slabtop.c:111
 msgid " -o, --once          only display once, then exit\n"
 msgstr " -o, --once          한 번만 나타내고 나갑니다\n"
 
-#: src/hugetop.c:409
+#: src/hugetop.c:432
 msgid " -H, --human         display human-readable output\n"
 msgstr " -H, --human         가독 형식으로 출력 표시\n"
 
-#: src/hugetop.c:445 src/slabtop.c:201
+#: src/hugetop.c:468 src/slabtop.c:201
 msgid "illegal delay"
 msgstr "잘못된 지연 시간 값"
 
-#: src/hugetop.c:448 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
+#: src/hugetop.c:471 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
 msgid "delay must be positive integer"
 msgstr "지연 시간 값은 양의 정수값이어야 합니다"
 
-#: src/hugetop.c:476 src/slabtop.c:331
+#: src/hugetop.c:499 src/slabtop.c:331
 msgid "terminal setting retrieval"
 msgstr "터미널 설정 가져오기"
 
@@ -279,11 +279,11 @@ msgstr "부적절한 %c 인자"
 
 #: src/kill.c:137 src/kill.c:154 src/pmap.c:805 src/pmap.c:820 src/skill.c:381
 #: src/skill.c:465 src/tload.c:135 src/tload.c:140 src/vmstat.c:1083
-#: src/vmstat.c:1092 src/watch.c:1205 src/watch.c:1226
+#: src/vmstat.c:1092 src/watch.c:1211 src/watch.c:1232
 msgid "failed to parse argument"
 msgstr "인자 해석 실패"
 
-#: src/kill.c:142 src/pgrep.c:946 src/pidof.c:250 src/pidof.c:290
+#: src/kill.c:142 src/pgrep.c:975 src/pidof.c:250 src/pidof.c:290
 #: src/sysctl.c:894
 msgid "internal error"
 msgstr "내부 오류"
@@ -463,7 +463,7 @@ msgstr ""
 msgid "  --env <name=val,...>     match on environment variable\n"
 msgstr "  --env <name=val,...>     환경 변수에 값을 대응합니다\n"
 
-#: src/pgrep.c:238 src/pgrep.c:842 src/w.c:424
+#: src/pgrep.c:238 src/pgrep.c:871 src/w.c:424
 msgid "Unable to create pid info structure"
 msgstr "PID 정보를 구성할 수 없습니다"
 
@@ -471,58 +471,58 @@ msgstr "PID 정보를 구성할 수 없습니다"
 msgid "invalid empty list"
 msgstr "부적절한 빈 목록"
 
-#: src/pgrep.c:385
+#: src/pgrep.c:389
 msgid "Unable to open pidfile"
 msgstr "PID 파일을 열 수 없습니다"
 
-#: src/pgrep.c:392
+#: src/pgrep.c:396
 msgid "Locking check for pidfile failed"
 msgstr "PID 파일 잠금 검사 실패"
 
-#: src/pgrep.c:422
+#: src/pgrep.c:437
 #, c-format
 msgid "invalid user name: %s"
 msgstr "부적절한 사용자 이름: %s"
 
-#: src/pgrep.c:439
+#: src/pgrep.c:454
 #, c-format
 msgid "invalid group name: %s"
 msgstr "부적절한 그룹 이름: %s"
 
-#: src/pgrep.c:450
+#: src/pgrep.c:465
 #, c-format
 msgid "invalid process group: %s"
 msgstr "부적절한 프로세스 그룹: %s"
 
-#: src/pgrep.c:462
+#: src/pgrep.c:477
 #, c-format
 msgid "invalid session id: %s"
 msgstr "부적절한 세션 ID: %s"
 
-#: src/pgrep.c:474
+#: src/pgrep.c:489
 #, c-format
 msgid "not a number: %s"
 msgstr "숫자 아님: %s"
 
-#: src/pgrep.c:524
+#: src/pgrep.c:539
 #, c-format
 msgid "not a hex string: %s"
 msgstr "16진수 아님: %s"
 
-#: src/pgrep.c:559 src/skill.c:162
+#: src/pgrep.c:574 src/skill.c:162
 msgid "Unable to read process namespace information"
 msgstr "프로세스 이름 영역 정보를 읽을 수 없습니다"
 
-#: src/pgrep.c:754
+#: src/pgrep.c:769
 #, c-format
 msgid "regex error: %s"
 msgstr "정규 표현식 오류: %s"
 
-#: src/pgrep.c:837
+#: src/pgrep.c:852
 msgid "Error reading reference namespace information\n"
 msgstr "참조 이름 영역 정보 읽기 오류\n"
 
-#: src/pgrep.c:963
+#: src/pgrep.c:992
 #, c-format
 msgid ""
 "pattern that searches for process name longer than 15 characters will result "
@@ -532,12 +532,12 @@ msgstr ""
 "15글자를 넘는 프로세스 이름 패턴 검색시 일치하는 항목이 없을 수 있습니다\n"
 "완전한 명령행과 일치하는 항목을 검색하려면 `%s -f' 옵션을 사용하십시오."
 
-#: src/pgrep.c:1129
+#: src/pgrep.c:1158
 #, c-format
 msgid "Unknown signal \"%s\"."
 msgstr "알 수 없는 \"%s\" 시그널."
 
-#: src/pgrep.c:1316
+#: src/pgrep.c:1345
 #, c-format
 msgid ""
 "-L without -F makes no sense\n"
@@ -546,7 +546,7 @@ msgstr ""
 "-F 옵션을 뺀 -L 옵션의 사용은 부적절합니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1323
+#: src/pgrep.c:1352
 #, c-format
 msgid ""
 "Cannot use pidfile and pid option together\n"
@@ -555,7 +555,7 @@ msgstr ""
 "pidfile과 pid 옵션을 병용할 수 없습니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1328
+#: src/pgrep.c:1357
 #, c-format
 msgid ""
 "pidfile not valid\n"
@@ -564,7 +564,7 @@ msgstr ""
 "PID 파일이 올바르지 않습니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1336
+#: src/pgrep.c:1365
 #, c-format
 msgid ""
 "Cannot use --quiet and -a,--list-full options together\n"
@@ -573,7 +573,7 @@ msgstr ""
 "--quiet, -a 그리고 --list-full 옵션을 병용할 수 없습니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1341
+#: src/pgrep.c:1370
 #, c-format
 msgid ""
 "Cannot use --quiet and -l,--list-name options together\n"
@@ -582,7 +582,7 @@ msgstr ""
 "-quiet, -l 그리고--list-name 옵션을 병용할 수 없습니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1350
+#: src/pgrep.c:1379
 #, c-format
 msgid ""
 "only one pattern can be provided\n"
@@ -591,7 +591,7 @@ msgstr ""
 "한 번에 패턴 하나만 지정할 수 있습니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1354
+#: src/pgrep.c:1383
 #, c-format
 msgid ""
 "no matching criteria specified\n"
@@ -600,42 +600,42 @@ msgstr ""
 "지정한 검색어에 일치하는 항목이 없습니다\n"
 "자세한 정보는 `%s --help'를 입력하십시오."
 
-#: src/pgrep.c:1424
+#: src/pgrep.c:1453
 #, c-format
 msgid "pidfd_open for process %ld failed"
 msgstr "PID %ld번의 pidfd_open 호출 실패"
 
-#: src/pgrep.c:1427
+#: src/pgrep.c:1456
 #, c-format
 msgid "%s killed (pid %lu)\n"
 msgstr "%s 강제로 끝냄 (PID %lu)\n"
 
-#: src/pgrep.c:1432
+#: src/pgrep.c:1461
 #, c-format
 msgid "pid %ld killed, but process_mrelease failed"
 msgstr "PID %ld을(를) 강제 종료하였지만, process_mrelease 호출에 실패했습니다"
 
-#: src/pgrep.c:1442
+#: src/pgrep.c:1471
 #, c-format
 msgid "killing pid %ld failed"
 msgstr "PID %ld번 강제로 끝내기 실패"
 
-#: src/pgrep.c:1456
+#: src/pgrep.c:1485
 #, c-format
 msgid "waiting for %s (pid %lu)\n"
 msgstr "%s 기다리는 중 (PID %lu)\n"
 
-#: src/pgrep.c:1460
+#: src/pgrep.c:1489
 msgid "pidfd_open() not implemented in Linux < 5.3"
 msgstr ""
 "리눅스 커널 버전 5.3 이전에서는 pidfd_open() 함수를 구현하지 않았습니다"
 
-#: src/pgrep.c:1463
+#: src/pgrep.c:1492
 #, c-format
 msgid "opening pid %ld failed"
 msgstr "PID %ld번 열기 실패"
 
-#: src/pgrep.c:1477
+#: src/pgrep.c:1506
 msgid "epoll_wait failed"
 msgstr "epoll_wait 실패"
 
@@ -4265,18 +4265,18 @@ msgstr ""
 
 #. Translation Hint: next 2 must be treated together, with WORDS above & below aligned
 #: src/top/top_nls.c:812
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used,~3 %9.9s~2buff/cache~3 "
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2avail,~3 %9.9s~2buff/cache~3 "
 "~1    "
 msgstr ""
 "%s %s:~3 %9.9s~2총계,~3 %9.9s~2잔여,~3 %9.9s~2사용,~3 %9.9s~2버퍼/캐시~3 "
 "~1    "
 
 #: src/top/top_nls.c:814
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used.~3 %9.9s~2avail %s~3"
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2free.~3  %9.9s~2free %s~3"
 msgstr ""
 "%s %s:~3 %9.9s~2총계,~3 %9.9s~2잔여,~3 %9.9s~2사용.~3 %9.9s~2가용  %s~3"
 
@@ -4775,27 +4775,27 @@ msgstr "%13lu 포킹 횟수\n"
 msgid "-S requires k, K, m or M (default is KiB)"
 msgstr "-S 옵션에 k, K, m, M 값이 필요합니다(기본값 KiB)"
 
-#: src/watch.c:121
+#: src/watch.c:122
 #, c-format
 msgid " %s [options] command\n"
 msgstr " %s [<옵션>] <명령>\n"
 
-#: src/watch.c:124
+#: src/watch.c:125
 msgid "  -b, --beep             beep if command has a non-zero exit\n"
 msgstr ""
 "  -b, --beep             명령이 0이 아닌 종료 상태값으로 나갔을 때 알림음\n"
 
-#: src/watch.c:125
+#: src/watch.c:126
 msgid "  -c, --color            interpret ANSI color and style sequences\n"
 msgstr "  -c, --color            ANSI 색상 및 표시 방식 시퀀스 해석\n"
 
-#: src/watch.c:126
+#: src/watch.c:127
 msgid ""
 "  -C, --no-color         do not interpret ANSI color and style sequences\n"
 msgstr ""
 "  -C, --no-color         ANSI 색상 및 모양새 시퀀스를 해석하지 않습니다\n"
 
-#: src/watch.c:127
+#: src/watch.c:128
 msgid ""
 "  -d, --differences[=<permanent>]\n"
 "                         highlight changes between updates\n"
@@ -4803,20 +4803,20 @@ msgstr ""
 "  -d, --differences[=<영구>]\n"
 "                         업데이트 진행간 강조 상태 바꿈\n"
 
-#: src/watch.c:129
+#: src/watch.c:130
 msgid "  -e, --errexit          exit if command has a non-zero exit\n"
 msgstr ""
 "  -e, --errexit          명령이 0이 아닌 종료 상태값으로 나갔을 떄 나감\n"
 
-#: src/watch.c:130
+#: src/watch.c:131
 msgid "  -f, --follow           Follow the output and don't clear screen\n"
 msgstr "  -f, --follow           단일 행에 출력을 나타냅니다\n"
 
-#: src/watch.c:131
+#: src/watch.c:132
 msgid "  -g, --chgexit          exit when output from command changes\n"
 msgstr "  -g, --chgexit          명령 출력 내용이 바뀌면 나감\n"
 
-#: src/watch.c:132
+#: src/watch.c:133
 msgid ""
 "  -q, --equexit <cycles>\n"
 "                         exit when output from command does not change\n"
@@ -4824,66 +4824,66 @@ msgstr ""
 "  -q, --equexit <사이클>\n"
 "                         명령 출력이 바뀌지 않을 때 나감\n"
 
-#: src/watch.c:134
+#: src/watch.c:135
 msgid "  -n, --interval <secs>  seconds to wait between updates\n"
 msgstr "  -n, --interval <초>    업데이트간 기다릴 초 단위 시간\n"
 
-#: src/watch.c:135
+#: src/watch.c:136
 msgid "  -p, --precise          -n includes command running time\n"
 msgstr "  -p, --precise          -n 에 명령 실행 시간이 들어감\n"
 
-#: src/watch.c:136
+#: src/watch.c:137
 msgid "  -r, --no-rerun         do not rerun program on window resize\n"
 msgstr ""
 "  -r, --no-rerun         창 크기를 다시 조절할 때 프로그램을 다시 실행 안함\n"
 
-#: src/watch.c:137
+#: src/watch.c:138
 msgid "  -s, --shotsdir         directory to store screenshots\n"
 msgstr "  -s, --shotsdir         스크린샷을 저장할 디렉터리\n"
 
-#: src/watch.c:138
+#: src/watch.c:139
 msgid "  -t, --no-title         turn off header\n"
 msgstr "  -t, --no-title         헤더 출력 안함\n"
 
-#: src/watch.c:139
+#: src/watch.c:140
 msgid "  -w, --no-wrap          turn off line wrapping\n"
 msgstr "  -w, --no-wrap          줄 바꿈 안함\n"
 
-#: src/watch.c:140
+#: src/watch.c:141
 msgid "  -x, --exec             pass command to exec instead of \"sh -c\"\n"
 msgstr "  -x, --exec             \"sh -c\" 대신 실행할 명령 전달\n"
 
-#: src/watch.c:143
+#: src/watch.c:144
 msgid " -v, --version  output version information and exit\n"
 msgstr " -v, --version  버전 정보를 표시하고 나갑니다\n"
 
-#: src/watch.c:582
+#: src/watch.c:588
 #, c-format
 msgid "Every %.1fs: "
 msgstr "매 %.1f초: "
 
-#: src/watch.c:935
+#: src/watch.c:941
 msgid "unable to create IPC pipes"
 msgstr "IPC 파이프를 만들 수 없습니다"
 
-#: src/watch.c:942
+#: src/watch.c:948
 msgid "unable to fork process"
 msgstr "프로세스를 포킹할 수 없습니다"
 
-#: src/watch.c:988
+#: src/watch.c:994
 msgid "fdopen"
 msgstr "fdopen"
 
-#: src/watch.c:1177
+#: src/watch.c:1183
 msgid "Could not parse interval from WATCH_INTERVAL"
 msgstr "WATCH_INTERVAL의 주기 시간 값을 해석할 수 없습니다"
 
-#: src/watch.c:1247
+#: src/watch.c:1253
 #, c-format
 msgid "Follow -f option conflicts with change options -d,-e or -q"
 msgstr "다음 -f 옵션이 -d, -e, -q 옵션의 역할과 상충합니다"
 
-#: src/watch.c:1343
+#: src/watch.c:1349
 msgid "command exit with a non-zero status, press a key to exit"
 msgstr ""
 "0이 아닌 종료 상태값으로 명령을 나왔습니다. 나가려면 아무 키나 누르십시오"

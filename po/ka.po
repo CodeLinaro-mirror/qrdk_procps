@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: procps-ng-4.0.4-rc1\n"
 "Report-Msgid-Bugs-To: procps@freelists.org\n"
-"POT-Creation-Date: 2026-08-04 20:47+1000\n"
+"POT-Creation-Date: 2026-12-10 18:59+1100\n"
 "PO-Revision-Date: 2023-08-20 11:17+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -23,7 +23,7 @@ msgstr ""
 msgid "write error"
 msgstr "ჩაწერის შეცდომა"
 
-#: src/free.c:73 src/hugetop.c:404 src/slabtop.c:108 src/uptime.c:106
+#: src/free.c:73 src/hugetop.c:427 src/slabtop.c:108 src/uptime.c:106
 #, c-format
 msgid " %s [options]\n"
 msgstr " %s [პარამეტრები]\n"
@@ -201,36 +201,36 @@ msgstr "ჯამი:"
 msgid "Comm:"
 msgstr "ბრძანება:"
 
-#: src/hugetop.c:363
+#: src/hugetop.c:386
 msgid "     PID     SHARED    PRIVATE COMMAND"
 msgstr ""
 
-#: src/hugetop.c:406 src/slabtop.c:110
+#: src/hugetop.c:429 src/slabtop.c:110
 msgid " -d, --delay <secs>  delay updates\n"
 msgstr " -d, --delay <secs>  განახლებების დაყოვნება\n"
 
-#: src/hugetop.c:407
+#: src/hugetop.c:430
 msgid " -n, --numa          display per NUMA nodes Huge pages information\n"
 msgstr ""
 
-#: src/hugetop.c:408 src/slabtop.c:111
+#: src/hugetop.c:431 src/slabtop.c:111
 msgid " -o, --once          only display once, then exit\n"
 msgstr " -o, --once          ერთხელ ჩვენება და გასვლა\n"
 
-#: src/hugetop.c:409
+#: src/hugetop.c:432
 #, fuzzy
 msgid " -H, --human         display human-readable output\n"
 msgstr " -h, --human         ადამიანისთვის წაკითხვადი სახით გამოტანა\n"
 
-#: src/hugetop.c:445 src/slabtop.c:201
+#: src/hugetop.c:468 src/slabtop.c:201
 msgid "illegal delay"
 msgstr "არასწორი დაყოვნება"
 
-#: src/hugetop.c:448 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
+#: src/hugetop.c:471 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
 msgid "delay must be positive integer"
 msgstr "დაყოვნება დადებითი მთელი რიცხვი უნდა იყოს"
 
-#: src/hugetop.c:476 src/slabtop.c:331
+#: src/hugetop.c:499 src/slabtop.c:331
 msgid "terminal setting retrieval"
 msgstr ""
 
@@ -284,11 +284,11 @@ msgstr "არასწორი არგუმენტი %c"
 
 #: src/kill.c:137 src/kill.c:154 src/pmap.c:805 src/pmap.c:820 src/skill.c:381
 #: src/skill.c:465 src/tload.c:135 src/tload.c:140 src/vmstat.c:1083
-#: src/vmstat.c:1092 src/watch.c:1205 src/watch.c:1226
+#: src/vmstat.c:1092 src/watch.c:1211 src/watch.c:1232
 msgid "failed to parse argument"
 msgstr "არგუმენტის დამუშავების შეცდომა"
 
-#: src/kill.c:142 src/pgrep.c:946 src/pidof.c:250 src/pidof.c:290
+#: src/kill.c:142 src/pgrep.c:975 src/pidof.c:250 src/pidof.c:290
 #: src/sysctl.c:894
 msgid "internal error"
 msgstr "შიდა შეცდომა"
@@ -469,7 +469,7 @@ msgstr ""
 msgid "  --env <name=val,...>     match on environment variable\n"
 msgstr ""
 
-#: src/pgrep.c:238 src/pgrep.c:842 src/w.c:424
+#: src/pgrep.c:238 src/pgrep.c:871 src/w.c:424
 msgid "Unable to create pid info structure"
 msgstr "Pid-ის ინფორმაციის სტრუქტურის შექმნის შეცდომა"
 
@@ -478,59 +478,59 @@ msgstr "Pid-ის ინფორმაციის სტრუქტური
 msgid "invalid empty list"
 msgstr "არასწორი სახელების სივრცის სია"
 
-#: src/pgrep.c:385
+#: src/pgrep.c:389
 #, fuzzy
 msgid "Unable to open pidfile"
 msgstr "ჩართულობის დროის მიღება შეუძლებელია"
 
-#: src/pgrep.c:392
+#: src/pgrep.c:396
 msgid "Locking check for pidfile failed"
 msgstr ""
 
-#: src/pgrep.c:422
+#: src/pgrep.c:437
 #, c-format
 msgid "invalid user name: %s"
 msgstr "არასწორი მომხმარებლის სახელი: %s"
 
-#: src/pgrep.c:439
+#: src/pgrep.c:454
 #, c-format
 msgid "invalid group name: %s"
 msgstr "არასწორი ჯგუფის სახელი: %s"
 
-#: src/pgrep.c:450
+#: src/pgrep.c:465
 #, c-format
 msgid "invalid process group: %s"
 msgstr "არასწორი პროცესის ჯგუფი: %s"
 
-#: src/pgrep.c:462
+#: src/pgrep.c:477
 #, c-format
 msgid "invalid session id: %s"
 msgstr "არასწორი სესიის id: %s"
 
-#: src/pgrep.c:474
+#: src/pgrep.c:489
 #, c-format
 msgid "not a number: %s"
 msgstr "რიცხვი არაა: %s"
 
-#: src/pgrep.c:524
+#: src/pgrep.c:539
 #, c-format
 msgid "not a hex string: %s"
 msgstr "ტექსვსმ. სტრიქონი არაა: %s"
 
-#: src/pgrep.c:559 src/skill.c:162
+#: src/pgrep.c:574 src/skill.c:162
 msgid "Unable to read process namespace information"
 msgstr "პროცესის სახელების სივრცის ინფორმაციის წაკითხვა შეუძლებელია"
 
-#: src/pgrep.c:754
+#: src/pgrep.c:769
 #, c-format
 msgid "regex error: %s"
 msgstr "რეგექსის შეცდომა: %s"
 
-#: src/pgrep.c:837
+#: src/pgrep.c:852
 msgid "Error reading reference namespace information\n"
 msgstr "მიმართვის სახელების სივრცის ინფორმაციის წაკითხვის შეცდომა\n"
 
-#: src/pgrep.c:963
+#: src/pgrep.c:992
 #, c-format
 msgid ""
 "pattern that searches for process name longer than 15 characters will result "
@@ -538,95 +538,95 @@ msgid ""
 "Try `%s -f' option to match against the complete command line."
 msgstr ""
 
-#: src/pgrep.c:1129
+#: src/pgrep.c:1158
 #, c-format
 msgid "Unknown signal \"%s\"."
 msgstr "უცნობი სიგნალი \"%s\"."
 
-#: src/pgrep.c:1316
+#: src/pgrep.c:1345
 #, c-format
 msgid ""
 "-L without -F makes no sense\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1323
+#: src/pgrep.c:1352
 #, c-format
 msgid ""
 "Cannot use pidfile and pid option together\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1328
+#: src/pgrep.c:1357
 #, c-format
 msgid ""
 "pidfile not valid\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1336
+#: src/pgrep.c:1365
 #, c-format
 msgid ""
 "Cannot use --quiet and -a,--list-full options together\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1341
+#: src/pgrep.c:1370
 #, c-format
 msgid ""
 "Cannot use --quiet and -l,--list-name options together\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1350
+#: src/pgrep.c:1379
 #, c-format
 msgid ""
 "only one pattern can be provided\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1354
+#: src/pgrep.c:1383
 #, c-format
 msgid ""
 "no matching criteria specified\n"
 "Try `%s --help' for more information."
 msgstr ""
 
-#: src/pgrep.c:1424
+#: src/pgrep.c:1453
 #, fuzzy, c-format
 msgid "pidfd_open for process %ld failed"
 msgstr "pid %ld -ის გახსნის შეცდომა"
 
-#: src/pgrep.c:1427
+#: src/pgrep.c:1456
 #, c-format
 msgid "%s killed (pid %lu)\n"
 msgstr "%s მოკვდა (pid %lu)\n"
 
-#: src/pgrep.c:1432
+#: src/pgrep.c:1461
 #, c-format
 msgid "pid %ld killed, but process_mrelease failed"
 msgstr ""
 
-#: src/pgrep.c:1442
+#: src/pgrep.c:1471
 #, c-format
 msgid "killing pid %ld failed"
 msgstr "pid %ld -ის მოკვლის შეცდომა"
 
-#: src/pgrep.c:1456
+#: src/pgrep.c:1485
 #, c-format
 msgid "waiting for %s (pid %lu)\n"
 msgstr "%s (pid %lu)-ის მოლოდინი\n"
 
-#: src/pgrep.c:1460
+#: src/pgrep.c:1489
 msgid "pidfd_open() not implemented in Linux < 5.3"
 msgstr ""
 
-#: src/pgrep.c:1463
+#: src/pgrep.c:1492
 #, c-format
 msgid "opening pid %ld failed"
 msgstr "pid %ld -ის გახსნის შეცდომა"
 
-#: src/pgrep.c:1477
+#: src/pgrep.c:1506
 msgid "epoll_wait failed"
 msgstr "epoll_wait -ის შეცდომა"
 
@@ -4042,14 +4042,14 @@ msgstr ""
 #: src/top/top_nls.c:812
 #, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used,~3 %9.9s~2buff/cache~3 "
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2avail,~3 %9.9s~2buff/cache~3 "
 "~1    "
 msgstr ""
 
 #: src/top/top_nls.c:814
 #, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used.~3 %9.9s~2avail %s~3"
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2free.~3  %9.9s~2free %s~3"
 msgstr ""
 
 #. Translation Hint:
@@ -4532,110 +4532,110 @@ msgstr "%13lu ფორკი\n"
 msgid "-S requires k, K, m or M (default is KiB)"
 msgstr ""
 
-#: src/watch.c:121
+#: src/watch.c:122
 #, c-format
 msgid " %s [options] command\n"
 msgstr " %s [პარამეტრი] ბრძანება\n"
 
-#: src/watch.c:124
+#: src/watch.c:125
 msgid "  -b, --beep             beep if command has a non-zero exit\n"
 msgstr ""
 
-#: src/watch.c:125
+#: src/watch.c:126
 msgid "  -c, --color            interpret ANSI color and style sequences\n"
 msgstr ""
 
-#: src/watch.c:126
+#: src/watch.c:127
 msgid ""
 "  -C, --no-color         do not interpret ANSI color and style sequences\n"
 msgstr ""
 
-#: src/watch.c:127
+#: src/watch.c:128
 msgid ""
 "  -d, --differences[=<permanent>]\n"
 "                         highlight changes between updates\n"
 msgstr ""
 
-#: src/watch.c:129
+#: src/watch.c:130
 msgid "  -e, --errexit          exit if command has a non-zero exit\n"
 msgstr ""
 
-#: src/watch.c:130
+#: src/watch.c:131
 #, fuzzy
 msgid "  -f, --follow           Follow the output and don't clear screen\n"
 msgstr " -L, --line          გამოტანის ერთ ხაზში ჩატევა\n"
 
-#: src/watch.c:131
+#: src/watch.c:132
 msgid "  -g, --chgexit          exit when output from command changes\n"
 msgstr ""
 
-#: src/watch.c:132
+#: src/watch.c:133
 msgid ""
 "  -q, --equexit <cycles>\n"
 "                         exit when output from command does not change\n"
 msgstr ""
 
-#: src/watch.c:134
+#: src/watch.c:135
 msgid "  -n, --interval <secs>  seconds to wait between updates\n"
 msgstr ""
 
-#: src/watch.c:135
+#: src/watch.c:136
 #, fuzzy
 msgid "  -p, --precise          -n includes command running time\n"
 msgstr ""
 " -a, --list-full           PID-ის და სრული ბრძანების სტრიქონის ჩვენება\n"
 
-#: src/watch.c:136
+#: src/watch.c:137
 msgid "  -r, --no-rerun         do not rerun program on window resize\n"
 msgstr ""
 
-#: src/watch.c:137
+#: src/watch.c:138
 msgid "  -s, --shotsdir         directory to store screenshots\n"
 msgstr ""
 
-#: src/watch.c:138
+#: src/watch.c:139
 msgid "  -t, --no-title         turn off header\n"
 msgstr ""
 
-#: src/watch.c:139
+#: src/watch.c:140
 msgid "  -w, --no-wrap          turn off line wrapping\n"
 msgstr ""
 
-#: src/watch.c:140
+#: src/watch.c:141
 msgid "  -x, --exec             pass command to exec instead of \"sh -c\"\n"
 msgstr ""
 
-#: src/watch.c:143
+#: src/watch.c:144
 msgid " -v, --version  output version information and exit\n"
 msgstr "  -V, --version              ვერსიის ჩვენება და გასვლა\n"
 
-#: src/watch.c:582
+#: src/watch.c:588
 #, c-format
 msgid "Every %.1fs: "
 msgstr ""
 
-#: src/watch.c:935
+#: src/watch.c:941
 msgid "unable to create IPC pipes"
 msgstr ""
 
-#: src/watch.c:942
+#: src/watch.c:948
 msgid "unable to fork process"
 msgstr ""
 
-#: src/watch.c:988
+#: src/watch.c:994
 msgid "fdopen"
 msgstr "fdopen"
 
-#: src/watch.c:1177
+#: src/watch.c:1183
 msgid "Could not parse interval from WATCH_INTERVAL"
 msgstr ""
 
-#: src/watch.c:1247
+#: src/watch.c:1253
 #, c-format
 msgid "Follow -f option conflicts with change options -d,-e or -q"
 msgstr ""
 
-#: src/watch.c:1343
+#: src/watch.c:1349
 msgid "command exit with a non-zero status, press a key to exit"
 msgstr ""
 

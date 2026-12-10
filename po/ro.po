@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: procps-ng 4.0.7rc1\n"
 "Report-Msgid-Bugs-To: procps@freelists.org\n"
-"POT-Creation-Date: 2026-08-04 20:47+1000\n"
+"POT-Creation-Date: 2026-12-10 18:59+1100\n"
 "PO-Revision-Date: 2026-08-04 18:20+0200\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
@@ -42,7 +42,7 @@ msgstr "eroare de scriere"
 # acest mesaj și următoarele, pot să fie
 # vizualizate, rulînd comanda:
 # «free --help»
-#: src/free.c:73 src/hugetop.c:404 src/slabtop.c:108 src/uptime.c:106
+#: src/free.c:73 src/hugetop.c:427 src/slabtop.c:108 src/uptime.c:106
 #, c-format
 msgid " %s [options]\n"
 msgstr " %s [opțiuni]\n"
@@ -253,7 +253,7 @@ msgstr "Total:"
 msgid "Comm:"
 msgstr "Com.:"
 
-#: src/hugetop.c:363
+#: src/hugetop.c:386
 msgid "     PID     SHARED    PRIVATE COMMAND"
 msgstr "     PID     PARTAJATĂ PRIVATĂ COMANDĂ"
 
@@ -277,39 +277,39 @@ msgstr "     PID     PARTAJATĂ PRIVATĂ COMANDĂ"
 # *****
 # din aceste ideii, a fost (re)plăsmuit mesajul, la
 # forma ce se poate vedea
-#: src/hugetop.c:406 src/slabtop.c:110
+#: src/hugetop.c:429 src/slabtop.c:110
 msgid " -d, --delay <secs>  delay updates\n"
 msgstr ""
 " -d, --delay <sec>   întârzierea dintre actualizări (intervalul de "
 "actualizare;\n"
 "                     sec = numărul de secunde pentru întârziere)\n"
 
-#: src/hugetop.c:407
+#: src/hugetop.c:430
 msgid " -n, --numa          display per NUMA nodes Huge pages information\n"
 msgstr ""
 " -n, --numa          afișează informații despre paginile imense pe nodurile "
 "NUM\n"
 
-#: src/hugetop.c:408 src/slabtop.c:111
+#: src/hugetop.c:431 src/slabtop.c:111
 msgid " -o, --once          only display once, then exit\n"
 msgstr " -o, --once          se afișează o singură dată, apoi se iese\n"
 
-#: src/hugetop.c:409
+#: src/hugetop.c:432
 msgid " -H, --human         display human-readable output\n"
 msgstr ""
 " -H, --human         afișează ieșirea într-o formă care poate fi citită "
 "ușor\n"
 "                     de către om\n"
 
-#: src/hugetop.c:445 src/slabtop.c:201
+#: src/hugetop.c:468 src/slabtop.c:201
 msgid "illegal delay"
 msgstr "întârziere incorectă"
 
-#: src/hugetop.c:448 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
+#: src/hugetop.c:471 src/slabtop.c:203 src/tload.c:142 src/vmstat.c:1085
 msgid "delay must be positive integer"
 msgstr "întârzierea trebuie să fie un număr întreg pozitiv"
 
-#: src/hugetop.c:476 src/slabtop.c:331
+#: src/hugetop.c:499 src/slabtop.c:331
 msgid "terminal setting retrieval"
 msgstr "se preiau configurările terminalului"
 
@@ -369,11 +369,11 @@ msgstr "argument nevalid %c"
 
 #: src/kill.c:137 src/kill.c:154 src/pmap.c:805 src/pmap.c:820 src/skill.c:381
 #: src/skill.c:465 src/tload.c:135 src/tload.c:140 src/vmstat.c:1083
-#: src/vmstat.c:1092 src/watch.c:1205 src/watch.c:1226
+#: src/vmstat.c:1092 src/watch.c:1211 src/watch.c:1232
 msgid "failed to parse argument"
 msgstr "nu s-a reușit să se analizeze argumentul"
 
-#: src/kill.c:142 src/pgrep.c:946 src/pidof.c:250 src/pidof.c:290
+#: src/kill.c:142 src/pgrep.c:975 src/pidof.c:250 src/pidof.c:290
 #: src/sysctl.c:894
 msgid "internal error"
 msgstr "eroare internă"
@@ -586,7 +586,7 @@ msgstr ""
 msgid "  --env <name=val,...>     match on environment variable\n"
 msgstr "  --env <nume=val,...>     potrivire cu variabila de mediu\n"
 
-#: src/pgrep.c:238 src/pgrep.c:842 src/w.c:424
+#: src/pgrep.c:238 src/pgrep.c:871 src/w.c:424
 msgid "Unable to create pid info structure"
 msgstr "Nu se poate crea structura de informații pid"
 
@@ -594,58 +594,58 @@ msgstr "Nu se poate crea structura de informații pid"
 msgid "invalid empty list"
 msgstr "listă goală nevalidă"
 
-#: src/pgrep.c:385
+#: src/pgrep.c:389
 msgid "Unable to open pidfile"
 msgstr "Nu s-a putut deschide fișierul pid"
 
-#: src/pgrep.c:392
+#: src/pgrep.c:396
 msgid "Locking check for pidfile failed"
 msgstr "Verificarea blocajului pentru fișierul pid a eșuat"
 
-#: src/pgrep.c:422
+#: src/pgrep.c:437
 #, c-format
 msgid "invalid user name: %s"
 msgstr "nume de utilizator nevalid: %s"
 
-#: src/pgrep.c:439
+#: src/pgrep.c:454
 #, c-format
 msgid "invalid group name: %s"
 msgstr "nume de grup nevalid: %s"
 
-#: src/pgrep.c:450
+#: src/pgrep.c:465
 #, c-format
 msgid "invalid process group: %s"
 msgstr "grup de procese nevalid: %s"
 
-#: src/pgrep.c:462
+#: src/pgrep.c:477
 #, c-format
 msgid "invalid session id: %s"
 msgstr "ID de sesiune nevalid: %s"
 
-#: src/pgrep.c:474
+#: src/pgrep.c:489
 #, c-format
 msgid "not a number: %s"
 msgstr "nu este un număr: %s"
 
-#: src/pgrep.c:524
+#: src/pgrep.c:539
 #, c-format
 msgid "not a hex string: %s"
 msgstr "nu este un șir hexazecimal: %s"
 
-#: src/pgrep.c:559 src/skill.c:162
+#: src/pgrep.c:574 src/skill.c:162
 msgid "Unable to read process namespace information"
 msgstr "Nu se pot citi informațiile despre spațiul de nume ale procesului"
 
-#: src/pgrep.c:754
+#: src/pgrep.c:769
 #, c-format
 msgid "regex error: %s"
 msgstr "eroare expresie regulată: %s"
 
-#: src/pgrep.c:837
+#: src/pgrep.c:852
 msgid "Error reading reference namespace information\n"
 msgstr "Eroare la citirea informațiilor despre spațiul de nume de referință\n"
 
-#: src/pgrep.c:963
+#: src/pgrep.c:992
 #, c-format
 msgid ""
 "pattern that searches for process name longer than 15 characters will result "
@@ -657,12 +657,12 @@ msgstr ""
 "Încercați cu opțiunea «%s -f» pentru a se potrivi cu linia de comandă "
 "completă."
 
-#: src/pgrep.c:1129
+#: src/pgrep.c:1158
 #, c-format
 msgid "Unknown signal \"%s\"."
 msgstr "Semnal necunoscut „%s”."
 
-#: src/pgrep.c:1316
+#: src/pgrep.c:1345
 #, c-format
 msgid ""
 "-L without -F makes no sense\n"
@@ -671,7 +671,7 @@ msgstr ""
 "„-L” fără „-F” nu are sens\n"
 "Încercați «%s --help» pentru mai multe informații."
 
-#: src/pgrep.c:1323
+#: src/pgrep.c:1352
 #, c-format
 msgid ""
 "Cannot use pidfile and pid option together\n"
@@ -680,7 +680,7 @@ msgstr ""
 "Opțiunile pidfile și pid nu pot fi utilizate împreună.\n"
 "Încercați «%s --help» pentru mai multe informații."
 
-#: src/pgrep.c:1328
+#: src/pgrep.c:1357
 #, c-format
 msgid ""
 "pidfile not valid\n"
@@ -689,7 +689,7 @@ msgstr ""
 "fișierul de PID nu este valid\n"
 "Încercați «%s --help» pentru mai multe informații."
 
-#: src/pgrep.c:1336
+#: src/pgrep.c:1365
 #, c-format
 msgid ""
 "Cannot use --quiet and -a,--list-full options together\n"
@@ -698,7 +698,7 @@ msgstr ""
 "Opțiunile „--quiet” și „-a,--list-full” nu pot fi utilizate împreună.\n"
 "Încercați «%s --help» pentru informații suplimentare."
 
-#: src/pgrep.c:1341
+#: src/pgrep.c:1370
 #, c-format
 msgid ""
 "Cannot use --quiet and -l,--list-name options together\n"
@@ -707,7 +707,7 @@ msgstr ""
 "Opțiunile „--quiet” și „-l,--list-name” nu pot fi utilizate împreună.\n"
 "Încercați «%s --help» pentru informații suplimentare."
 
-#: src/pgrep.c:1350
+#: src/pgrep.c:1379
 #, c-format
 msgid ""
 "only one pattern can be provided\n"
@@ -716,7 +716,7 @@ msgstr ""
 "doar un model poate fi furnizat\n"
 "Încercați «%s --help» pentru mai multe informații."
 
-#: src/pgrep.c:1354
+#: src/pgrep.c:1383
 #, c-format
 msgid ""
 "no matching criteria specified\n"
@@ -725,41 +725,41 @@ msgstr ""
 "nu sunt specificate criterii de potrivire\n"
 "Încercați «%s --help» pentru mai multe informații."
 
-#: src/pgrep.c:1424
+#: src/pgrep.c:1453
 #, c-format
 msgid "pidfd_open for process %ld failed"
 msgstr "pidfd_open pentru procesul %ld a eșuat"
 
-#: src/pgrep.c:1427
+#: src/pgrep.c:1456
 #, c-format
 msgid "%s killed (pid %lu)\n"
 msgstr "%s omorât (pid %lu)\n"
 
-#: src/pgrep.c:1432
+#: src/pgrep.c:1461
 #, c-format
 msgid "pid %ld killed, but process_mrelease failed"
 msgstr "pid-ul %ld a fost omorât, dar process_mrelease a eșuat"
 
-#: src/pgrep.c:1442
+#: src/pgrep.c:1471
 #, c-format
 msgid "killing pid %ld failed"
 msgstr "omorârea pid-ului %ld a eșuat"
 
-#: src/pgrep.c:1456
+#: src/pgrep.c:1485
 #, c-format
 msgid "waiting for %s (pid %lu)\n"
 msgstr "se așteaptă %s (pid %lu)\n"
 
-#: src/pgrep.c:1460
+#: src/pgrep.c:1489
 msgid "pidfd_open() not implemented in Linux < 5.3"
 msgstr "funcția pidfd_open() nu este implementată în nucleui Linux < 5.3"
 
-#: src/pgrep.c:1463
+#: src/pgrep.c:1492
 #, c-format
 msgid "opening pid %ld failed"
 msgstr "deschiderea pid-ului %ld a eșuat"
 
-#: src/pgrep.c:1477
+#: src/pgrep.c:1506
 msgid "epoll_wait failed"
 msgstr "epoll_wait a eșuat"
 
@@ -4654,18 +4654,18 @@ msgstr ""
 
 #. Translation Hint: next 2 must be treated together, with WORDS above & below aligned
 #: src/top/top_nls.c:812
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used,~3 %9.9s~2buff/cache~3 "
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2avail,~3 %9.9s~2buff/cache~3 "
 "~1    "
 msgstr ""
 "%s %s:~3 %9.9s~2total,~3 %9.9s~2liberă,~3 %9.9s~2utilizată,~3 %9.9s~2buff/"
 "cache~3 ~1    "
 
 #: src/top/top_nls.c:814
-#, c-format
+#, fuzzy, c-format
 msgid ""
-"%s %s:~3 %9.9s~2total,~3 %9.9s~2free,~3 %9.9s~2used.~3 %9.9s~2avail %s~3"
+"%s %s:~3 %9.9s~2total,~3 %9.9s~2used,~3 %9.9s~2free.~3  %9.9s~2free %s~3"
 msgstr ""
 "%s %s:~3 %9.9s~2total,~3 %9.9s~2liberă,~3 %9.9s~2utilizată.~3 %9.9s~2dispo "
 "%s~3"
@@ -5201,30 +5201,30 @@ msgstr "opțiunea „-S” necesită k, K, m sau M ca argument (implicit este Ki
 # acest mesaj și următoarele, pot să fie
 # vizualizate, rulînd comanda:
 # «watch --help»
-#: src/watch.c:121
+#: src/watch.c:122
 #, c-format
 msgid " %s [options] command\n"
 msgstr " %s [opțiuni] comanda\n"
 
-#: src/watch.c:124
+#: src/watch.c:125
 msgid "  -b, --beep             beep if command has a non-zero exit\n"
 msgstr ""
 "  -b, --beep             emite un bip dacă comanda are o ieșire diferită de "
 "zero\n"
 
-#: src/watch.c:125
+#: src/watch.c:126
 msgid "  -c, --color            interpret ANSI color and style sequences\n"
 msgstr ""
 "  -c, --color            interpretează secvențele de culoare și stil ANSI\n"
 
-#: src/watch.c:126
+#: src/watch.c:127
 msgid ""
 "  -C, --no-color         do not interpret ANSI color and style sequences\n"
 msgstr ""
 "  -C, --no-color         nu interpretează secvențele de culoare și stil "
 "ANSI\n"
 
-#: src/watch.c:127
+#: src/watch.c:128
 msgid ""
 "  -d, --differences[=<permanent>]\n"
 "                         highlight changes between updates\n"
@@ -5232,21 +5232,21 @@ msgstr ""
 "  -d, --differences[=<permanent>]\n"
 "                         evidențiază modificările dintre actualizări\n"
 
-#: src/watch.c:129
+#: src/watch.c:130
 msgid "  -e, --errexit          exit if command has a non-zero exit\n"
 msgstr ""
 "  -e, --errexit          iese dacă comanda are o ieșire diferită de zero\n"
 
-#: src/watch.c:130
+#: src/watch.c:131
 msgid "  -f, --follow           Follow the output and don't clear screen\n"
 msgstr "  -f, --follow           monitorizează ieșirea și nu șterge ecranul\n"
 
-#: src/watch.c:131
+#: src/watch.c:132
 msgid "  -g, --chgexit          exit when output from command changes\n"
 msgstr ""
 "  -g, --chgexit          iese atunci când ieșirea de la comandă se modifică\n"
 
-#: src/watch.c:132
+#: src/watch.c:133
 msgid ""
 "  -q, --equexit <cycles>\n"
 "                         exit when output from command does not change\n"
@@ -5254,74 +5254,74 @@ msgstr ""
 "  -q, --equexit <cicluri>\n"
 "                         iese când ieșirea din comandă nu se modifică\n"
 
-#: src/watch.c:134
+#: src/watch.c:135
 msgid "  -n, --interval <secs>  seconds to wait between updates\n"
 msgstr ""
 "  -n, --interval <secunde>\n"
 "                         numărul de secunde de așteptare între actualizări\n"
 
-#: src/watch.c:135
+#: src/watch.c:136
 msgid "  -p, --precise          -n includes command running time\n"
 msgstr ""
 "  -p, --precise          ca „-n”, dar include timpul de execuție a comenzii\n"
 
-#: src/watch.c:136
+#: src/watch.c:137
 msgid "  -r, --no-rerun         do not rerun program on window resize\n"
 msgstr ""
 "  -r, --no-rerun         nu reexecută programul la redimensionarea "
 "ferestrei\n"
 
-#: src/watch.c:137
+#: src/watch.c:138
 msgid "  -s, --shotsdir         directory to store screenshots\n"
 msgstr ""
 "  -s, --shotsdir         director pentru stocarea capturilor de ecran\n"
 
-#: src/watch.c:138
+#: src/watch.c:139
 msgid "  -t, --no-title         turn off header\n"
 msgstr "  -t, --no-title         nu afișează antetul (titlurile)\n"
 
-#: src/watch.c:139
+#: src/watch.c:140
 msgid "  -w, --no-wrap          turn off line wrapping\n"
 msgstr "  -w, --no-wrap          dezactivează întreruperile de linie\n"
 
-#: src/watch.c:140
+#: src/watch.c:141
 msgid "  -x, --exec             pass command to exec instead of \"sh -c\"\n"
 msgstr ""
 "  -x, --exec             pasează comanda lui „exec” în loc de „sh -c”\n"
 
-#: src/watch.c:143
+#: src/watch.c:144
 msgid " -v, --version  output version information and exit\n"
 msgstr " -v, --version  afișează informații despre versiune și iese\n"
 
-#: src/watch.c:582
+#: src/watch.c:588
 #, c-format
 msgid "Every %.1fs: "
 msgstr "La fiecare %.1fs: "
 
-#: src/watch.c:935
+#: src/watch.c:941
 msgid "unable to create IPC pipes"
 msgstr "nu se pot crea conductele IPC"
 
-#: src/watch.c:942
+#: src/watch.c:948
 msgid "unable to fork process"
 msgstr "nu se poate bifurca procesul"
 
-#: src/watch.c:988
+#: src/watch.c:994
 msgid "fdopen"
 msgstr "fdopen"
 
-#: src/watch.c:1177
+#: src/watch.c:1183
 msgid "Could not parse interval from WATCH_INTERVAL"
 msgstr "Nu s-a putut analiza intervalul de la WATCH_INTERVAL"
 
-#: src/watch.c:1247
+#: src/watch.c:1253
 #, c-format
 msgid "Follow -f option conflicts with change options -d,-e or -q"
 msgstr ""
 "Opțiunea „-f” intră în conflict cu opțiunile de modificare „-d”, „-e” sau „-"
 "q”."
 
-#: src/watch.c:1343
+#: src/watch.c:1349
 msgid "command exit with a non-zero status, press a key to exit"
 msgstr ""
 "comanda a ieșit cu o stare diferită de zero, apăsați o tastă pentru a ieși"
